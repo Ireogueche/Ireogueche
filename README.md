@@ -1,68 +1,93 @@
 ```html
 <div align="center">
 
-<img src="https://avatars.githubusercontent.com/u/123901601?v=4" width="150" alt="Shepherd" />
-
-<h2>Shepherd <sub>@Ireogueche</sub></h2>
-<code>LAW × TECHNOLOGY × CYBERSECURITY</code>
+<img src="https://img.shields.io/badge/PROFILE-Ireogueche-7c5cff?style=flat-square&labelColor=111827" />
+<img src="https://img.shields.io/badge/ENVIRONMENT-Linux-38bdf8?style=flat-square&labelColor=111827" />
 
 </div>
 
 <table>
 <tr>
-<td width="42%" valign="top">
+<td colspan="2">
+<pre>
+┌──────────────────────────────────────────────────────────────────────────────┐
+│  ●  ●  ●   shepherd@Ireogueche: ~                                    ▢  ✕  │
+├──────────────────────────────────────────────────────────────────────────────┤
+│  terminal session  //  profile overview                                      │
+└──────────────────────────────────────────────────────────────────────────────┘
+</pre>
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
 
 <pre>
-      .----------------.
-      |  USER PROFILE  |
-      '----------------'
-
-      handle: Ireogueche
-      status: learning
-      base:   Nigeria
-
-      interests:
-       * cybersecurity
-       * privacy
-       * technology law
-       * information security
-
-      currently:
-       * Linux / Kali
-       * Python
-       * networking
-       * computer science
+                              --==-
+                            +#%%%%%#*-
+                          +%##****##%%*
+                         =%+=:.::--=+*%+
+                         #*-----===+++*#
+                         *+++*%*+#%###*#
+                         ++=+*+=.+++*++*
+                         ++-:=---+++=+*#
+                         :+***==****##%+
+                          -#*+==-=+**#%=
+                           =*+--++++#%#
+                          -####***#%%%#
+                         +**#+*#%%%%####
+                      ==***+*****#######
+                 -=++*##*##########%%%%%%#
+                =******#***####%####%%##*#*
+               +****#**##******###########**
+              +***#*##**#**#####*##**********
+             :***#####**##*##########******##
+             +*####%##***#**##########****####
+            -***###%%#********#*#############*
+           =++***##%@####********###########*
+          =++****##%@@%###***********###%%%###
+         +****####%@*=%%###*****+********####%%
+        ****#####%@+  #%%%%##**++*+********#%%@@
+       **++++*%%%@=   =@%%%%%%##***#%%@@@@@@@@@@
+      -+++++++*#@+     %%@@%%%%%%%%######%%%%%@@
+      -+++++++*#+      *@%%%%%%%@@@@@@%%%%%%%#%@@
+      =***+++++#:       #%%%%@@@@@@@@@@@@@@@@@@@
+  -=++*#*++=----==      #######%##%%%%%%%%##%%#
+=*****#%%#%=::::=*%##***#%%%%%%%#****###%%%%#
+****###%%@@+::::--+%%%###***###%%%%%%%%%##**
+######%%%%%=--:::--+%%%%%####**#########****
+####%%%%%%%=----===+#%%%%%%#####******++***###
 </pre>
 
 </td>
-<td width="58%" valign="top">
+<td width="50%" valign="top">
 
 <pre>
-$ whoami
-Shepherd
+┌──(shepherd㉿Ireogueche)-[~]
+└─$ whoami
 
-$ education
-Law
-Enugu State University of
-Science and Technology
+Divinegift Ireogueche
 
-$ technical_interests
-Python             [ learning ]
-Linux              [ learning ]
-Networking         [ learning ]
-Cybersecurity      [ exploring ]
-Data protection    [ researching ]
+┌──(shepherd㉿Ireogueche)-[~]
+└─$ cat about.txt
 
-$ research
-Ethical security testing
-Information security
-Privacy & digital rights
-Cyber law
+Name       : Divinegift
+Username   : Ireogueche
+Location   : Nigeria
+Education  : Law
+University : ESUT
 
-$ objective
-Understand how systems work,
-how they fail, and how to
-make them safer.
+┌──(shepherd㉿Ireogueche)-[~]
+└─$ neofetch
+
+OS         : Linux / Kali Linux
+Shell      : Bash
+Language   : Python
+Focus      : Cybersecurity
+Interests  : Privacy & technology law
+
+┌──(shepherd㉿Ireogueche)-[~]
+└─$ _
 </pre>
 
 </td>
@@ -71,35 +96,52 @@ make them safer.
 
 ---
 
-### // TECH STACK & TOOLS
+### `~/interests`
+
+<pre>
+┌──(shepherd㉿Ireogueche)-[~/interests]
+└─$ ls -1
+
+cybersecurity/
+information-security/
+data-privacy/
+networking/
+python/
+cyber-law/
+</pre>
+
+### `~/toolkit`
 
 <p>
-  <img src="https://skillicons.dev/icons?i=linux,python,git,github" />
+  <img src="https://skillicons.dev/icons?i=linux,python,git,github" alt="Linux, Python, Git and GitHub" />
 </p>
 
-<p>
-  <code>Nmap</code> · <code>Wireshark</code> · <code>Burp Suite</code> · <code>Kali Linux</code>
-</p>
+<pre>
+┌──(shepherd㉿Ireogueche)-[~/learning]
+└─$ cat current-focus.txt
 
-### // GITHUB ACTIVITY
+  > Linux and command-line fundamentals
+  > Networking and security concepts
+  > Python programming
+  > Ethical security testing in authorised labs
+  > Privacy, data protection and cyber law
+</pre>
+
+### `~/github`
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Ireogueche&show_icons=true&hide_border=true&theme=transparent&rank_icon=github" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ireogueche&layout=compact&hide_border=true&theme=transparent" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Ireogueche&show_icons=true&hide_border=true&theme=transparent&title_color=7c5cff&icon_color=38bdf8&text_color=c9d1d9" alt="GitHub statistics" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ireogueche&layout=compact&hide_border=true&theme=transparent&title_color=7c5cff&text_color=c9d1d9" alt="Most used languages" />
 </p>
 
-### // CURRENT INTERESTS
+<pre>
+┌──(shepherd㉿Ireogueche)-[~]
+└─$ echo "Always learning. Always building."
 
-| | |
-|---|---|
-| `01` | Cybersecurity and authorised security testing |
-| `02` | Linux, networking and Python |
-| `03` | Information security and data protection |
-| `04` | Law, privacy and technology |
+Always learning. Always building.
+</pre>
 
----
-
-<p align="center">
-  <code>Curious by nature. Building knowledge one system at a time.</code>
-</p>
+<div align="center">
+  <a href="https://github.com/Ireogueche">github.com/Ireogueche</a>
+</div>
 ```
