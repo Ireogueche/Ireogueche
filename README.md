@@ -57,6 +57,9 @@ I'm passionate about continuous learning, practical problem-solving, and develop
 I'm building my technical portfolio and documenting my learning journey through practical exercises, personal projects, and cybersecurity research.
 
 More projects and learning experiences coming soon!
+```
+![Visitor Count](https://profile-counter.glitch.me/{YOUR USER}/count.svg)
+```
 
 ### 💡 My Philosophy
 
