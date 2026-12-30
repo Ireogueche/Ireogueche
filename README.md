@@ -1,72 +1,136 @@
-# 👋 Hi there, I'm Divinegift!
+```text
+██████╗ ██╗██╗   ██╗██╗███╗   ██╗███████╗
+██╔══██╗██║██║   ██║██║████╗  ██║██╔════╝
+██║  ██║██║██║   ██║██║██╔██╗ ██║█████╗
+██║  ██║██║╚██╗ ██╔╝██║██║╚██╗██║██╔══╝
+██████╔╝██║ ╚████╔╝ ██║██║ ╚████║███████╗
+╚═════╝ ╚═╝  ╚═══╝  ╚═╝╚═╝  ╚═══╝╚══════╝
 
-### 🔐 Aspiring Cybersecurity Professional | Law × Technology | Data Privacy
-
-Welcome to my GitHub profile!
-
-I'm a Law student at Enugu State University of Science and Technology (ESUT), with a growing interest in Cybersecurity, Information Security, and Data Privacy.
-
-My interest in technology goes beyond understanding how digital systems work. I'm particularly interested in how we can identify vulnerabilities, protect sensitive information, promote responsible digital practices, and create safer technological environments.
-
-With a foundation in Computer Science through CS50, alongside my legal education and training in Data Protection and Security, I'm exploring the intersection of technology, cybersecurity, and regulatory compliance.
-
-I'm passionate about continuous learning, practical problem-solving, and developing technical skills that address real-world challenges.
-
-### 🎯 What I'm Currently Learning
-
-- 🐧 Linux Fundamentals
-- 🌐 Computer Networking
-- 🔐 Cybersecurity Fundamentals
-- 🐍 Python Programming
-- 🛡️ Ethical Hacking
-- 🔎 Vulnerability Assessment
-- 🔏 Information Security and Data Protection
-
-### 🧰 Tools & Technologies
-
-- Linux & Kali Linux
-- Git & GitHub
-- Python
-- Wireshark
-- Nmap
-- Burp Suite
-- HTML & CSS
-
-*I'm continuously developing my knowledge and practical experience with these technologies.*
-
-### ⚖️ Areas of Interest
-
-- Cybersecurity and Ethical Hacking
-- Data Privacy and Information Security
-- Cyber Law and Regulatory Compliance
-- Nigerian Data Protection Act (NDPA 2023)
-- General Data Protection Regulation (GDPR)
-- Digital Rights and Responsible Technology
-
-### 🚀 My Learning Goals
-
-- Develop practical cybersecurity and technical skills.
-- Build hands-on projects that solve real-world problems.
-- Strengthen my understanding of networking, Linux, and programming.
-- Explore cybersecurity threats, vulnerabilities, and defence mechanisms.
-- Understand the relationship between cybersecurity, law, and data protection.
-- Collaborate, learn, and contribute to the growing technology ecosystem.
-
-### 📂 My Projects
-
-I'm building my technical portfolio and documenting my learning journey through practical exercises, personal projects, and cybersecurity research.
-
-More projects and learning experiences coming soon!
-```
-![Visitor Count](https://profile-counter.glitch.me/{YOUR USER}/count.svg)
+                 D I V I N E G I F T
+          CYBERSECURITY  //  LAW  //  PRIVACY
 ```
 
-### 💡 My Philosophy
+\<h1 align="center">DIVINEGIFT\</h1> \<p align="center">   \<b>Cybersecurity Learner · Law Student · Privacy Enthusiast\</b> \</p>
 
-> Technology creates opportunities, but security, privacy, and responsibility make those opportunities sustainable.
+\<p align="center">   \<img src="[https://img.shields.io/badge/FOCUS-CYBERSECURITY-00D4AA?style=for-the-badge&labelColor=101820](https://img.shields.io/badge/FOCUS-CYBERSECURITY-00D4AA?style=for-the-badge\&labelColor=101820)" />   \<img src="[https://img.shields.io/badge/DOMAIN-DATA%20PRIVACY-00D4AA?style=for-the-badge&labelColor=101820](https://img.shields.io/badge/DOMAIN-DATA%20PRIVACY-00D4AA?style=for-the-badge\&labelColor=101820)" />   \<img src="[https://img.shields.io/badge/MINDSET-ALWAYS%20LEARNING-00D4AA?style=for-the-badge&labelColor=101820](https://img.shields.io/badge/MINDSET-ALWAYS%20LEARNING-00D4AA?style=for-the-badge\&labelColor=101820)" /> \</p>
 
-### 🤝 Let's Connect
+---
 
-I'm open to learning opportunities, mentorship, collaboration, and connecting with individuals passionate about cybersecurity, technology, and digital innovation.
+### `01 // OPERATOR PROFILE`
 
-⭐ Thank you for visiting my profile!
+```yaml
+identity:
+  name: Divinegift
+  role: Law Student / Aspiring Cybersecurity Professional
+  institution: Enugu State University of Science and Technology
+
+interdisciplinary_focus:
+  - Cybersecurity
+  - Information Security
+  - Data Protection & Privacy
+  - Cyber Law
+  - Responsible Technology
+
+technical_foundation:
+  - CS50 / Computer Science
+  - Linux Fundamentals
+  - Networking
+  - Python Programming
+
+mission:
+  "Understand systems. Identify weaknesses.
+   Protect information. Defend digital rights."
+```
+
+I'm interested in the space where **technology, security and law intersect**.
+
+My journey combines legal education with technical exploration. I'm learning how digital systems operate, how vulnerabilities arise, how information can be protected, and how laws and responsible practices shape the digital environment.
+
+I believe cybersecurity isn't only about technology. It's also about people, rights, accountability and trust.
+
+### `02 // CURRENT OPERATIONS`
+
+| Area                 | Current focus                              |
+| -------------------- | ------------------------------------------ |
+| 🐧 Operating Systems | Linux & Kali Linux                         |
+| 🌐 Networking        | Networking fundamentals                    |
+| 🐍 Programming       | Python                                     |
+| 🔐 Security          | Cybersecurity fundamentals                 |
+| 🧪 Testing           | Ethical hacking & vulnerability assessment |
+| 🛡️ Defence          | Information security                       |
+| ⚖️ Governance        | Data protection & cyber law                |
+
+### `03 // TOOLKIT`
+
+\<p align="left">
+&#x20; \<img src="[https://skillicons.dev/icons?i=linux,python,git,github,html,css](https://skillicons.dev/icons?i=linux,python,git,github,html,css)" />
+\</p>
+
+**Security tools I'm exploring**
+
+`Wireshark` · `Nmap` · `Burp Suite` · `Kali Linux`
+
+> Tools are part of the learning process. I'm continuously developing practical experience and documenting what I learn.
+
+### `04 // RESEARCH & INTERESTS`
+
+```text
+[01] CYBERSECURITY
+     ├── Ethical Hacking
+     ├── Vulnerability Assessment
+     └── Security Research
+
+[02] PRIVACY & INFORMATION SECURITY
+     ├── Data Protection
+     ├── Information Security
+     └── Digital Rights
+
+[03] LAW & TECHNOLOGY
+     ├── Nigerian Data Protection Act (NDPA 2023)
+     ├── General Data Protection Regulation (GDPR)
+     └── Cyber Law & Regulatory Compliance
+```
+
+### `05 // PROJECT ARCHIVE`
+
+I'm building a practical portfolio through technical exercises, experiments, personal projects and cybersecurity research.
+
+My goal is to turn theory into working knowledge and document the process along the way.
+
+**Repository status:** `GROWING`
+
+*New projects and technical write-ups will be documented here as they become available.*
+
+### `06 // LEARNING OBJECTIVES`
+
+- [ ] Strengthen Linux and command-line proficiency.
+- [ ] Build practical Python projects.
+- [ ] Develop deeper networking knowledge.
+- [ ] Practise ethical security testing in authorised environments.
+- [ ] Learn vulnerability analysis and defensive techniques.
+- [ ] Explore the relationship between cybersecurity and data protection.
+- [ ] Publish useful technical documentation and projects.
+
+### `07 // OPERATING PRINCIPLES`
+
+```text
+01. Curiosity over assumptions.
+02. Evidence over speculation.
+03. Security with responsibility.
+04. Privacy is worth protecting.
+05. Learn continuously. Build deliberately.
+```
+
+> "Technology creates opportunities, but security, privacy, and responsibility make those opportunities sustainable."
+
+### `08 // ESTABLISH CONNECTION`
+
+\<p align="center">   Interested in cybersecurity, digital rights, privacy engineering   and responsible technology? \</p>
+
+\<p align="center">   \<b>Let's learn, build and exchange ideas.\</b> \</p>
+
+\<p align="center">   \<a href="[https://github.com/Ireogueche](https://github.com/Ireogueche)">     \<img src="[https://img.shields.io/badge/GITHUB-IREOGUECHE-00D4AA?style=for-the-badge&logo=github&logoColor=white&labelColor=101820](https://img.shields.io/badge/GITHUB-IREOGUECHE-00D4AA?style=for-the-badge\&logo=github\&logoColor=white\&labelColor=101820)" />   \</a> \</p>
+
+\<p align="center">
+&#x20; \<sub>END OF FILE // MORE TO COME.\</sub>
+\</p>
