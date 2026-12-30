@@ -1,146 +1,131 @@
 <div align="center">
 
-<table width="100%" cellpadding="0" cellspacing="0" border="0" bgcolor="#0b1020">
-<tr><td>
+<img src="https://raw.githubusercontent.com/Ireogueche/Ireogueche/main/assets/terminal-dashboard.svg" width="100%" alt="Shepherd's Linux terminal profile dashboard" />
 
-<table width="100%" cellpadding="10" cellspacing="0" border="0" bgcolor="#151b2b">
-<tr>
-<td><sub><b><font color="#ff6b6b">●</font> <font color="#f7c66a">●</font> <font color="#72d6a0">●</font></b></sub></td>
-<td align="center"><code>shepherd@Ireogueche: ~ — terminal</code></td>
-<td align="right"><sub>TTY 01 ·  bash</sub></td>
-</tr>
-</table>
+<a href="https://github.com/Ireogueche?tab=repositories"><img src="https://img.shields.io/badge/REPOSITORIES-111827?style=for-the-badge&logo=github&logoColor=8be9fd" alt="Repositories" /></a>
+<a href="https://github.com/Ireogueche?tab=stars"><img src="https://img.shields.io/badge/STARRED-111827?style=for-the-badge&logo=github&logoColor=bd93f9" alt="Starred projects" /></a>
+<a href="https://github.com/Ireogueche"><img src="https://komarev.com/ghpvc/?username=Ireogueche&style=for-the-badge&color=0e7490&label=PROFILE+VIEWS" alt="Profile views" /></a>
 
-<table width="100%" cellpadding="12" cellspacing="0" border="0" bgcolor="#0b1020">
+</div>
+
+<table width="100%" cellpadding="12" cellspacing="0">
 <tr>
-<td colspan="2">
-<pre><font color="#72d6a0">┌──(shepherd㉿Ireogueche)-[~]</font>
-└─$ <font color="#8be9fd">neofetch</font></pre>
+<td>
+
+<pre>┌──(shepherd㉿Ireogueche)-[~]
+└─$ <b>./boot-profile.sh</b>
+
+<span style="color:#55d6a5">[  OK  ]</span> Loading profile environment
+<span style="color:#55d6a5">[  OK  ]</span> Initialising learning modules
+<span style="color:#55d6a5">[  OK  ]</span> Starting security research journey
+<span style="color:#38bdf8">[ INFO ]</span> Mode: learn · build · investigate
+
+┌──(shepherd㉿Ireogueche)-[~/about]
+└─$ <b>cat identity.conf</b>
+
+USER       Divinegift Ireogueche
+HANDLE     Ireogueche
+EDUCATION  Law — ESUT
+LOCATION   Nigeria
+INTERESTS  Cybersecurity / Privacy / Technology</pre>
+
 </td>
 </tr>
 <tr>
-<td width="52%" valign="top">
-<pre><font color="#8be9fd">                           :=++-
-                          =#%%%%+.
-                         -%#%%%#%*.
-                        :##%%%%%%%+
-                        *%#+=++*#%%:
-                       .#*-..::-=*%+
-                       =%=::::-==+%*
-                       =#=:.:---=+##
-                       +*-=+++*#***#.
-                       =*==##+%%*#*#.
-                       -*+#%*:*#%%*#:
-                       =+=**=:++*++#- .
-                       =+:.::.-=-:=#- .
-                       -*--*+=+##*#*:
-                       .+*#+-#%+*%%*.
-                        =#*+=+*###%= .
-                        -#*+=.:+*#%: . .
-                        :#*-=+**+#%+-
-                         +*==**+*%%%%-.=-
-                         =#+-:-+#%#%%###+
-                        -%#%###%@@##%####:
-                       .+###%@@@@%#####**+  .
-                       =**#+*%%%%##%####%#-  ..
-                      =***#**#%%%#%##%@%***+-  .    .
-                   .-**#***#**#%%%%%@@%******+. . . .  .
-                 :=+*#*#%#*####%%%%@@#*******#*. ....  ..
-                :****##*#%@%%%##%@@%#*#*******#= .... .. .
-                =****##**##%%%#%%%#####***+*#***. ..  . ..
-             . -***#**#****###########**#**%####: ........
-           .. .+***#**#*###*#########***#*#%*#*#= ...... .
-           .. -**#*##*#**############**##*%###*#+ ........
-      ..   .. +**####*##*#######*******##*%#####*.........
-       ..... .*#*####*##########*******#*#%######: .......
-         ... .**##%##**###########****##*#%#%###%: .......
-         ... -*##%@##**#######%###****####@%%##%%- .......
-       .  . .+*###%%#**##*####%####**####%@@%*%%#- .......
-       ..    =*##*%%#***######%##########%@@##@%#= .......
-       .. . :+*##%%@#*#****#######%######%@%*%%*#+ .......
-   ..  ... .+****#%@%##*****######%%%####%@#%%###*........
-  ........ -++**###@%###******#*###%%%###%@%%###*#........
-   ...... .++**#*#%@@%##******#**##%%%%#%@@####*##:.......
-    ..... -*****##%@%%%##*********##%%%%%@@#%#</font></pre>
-</td>
-<td width="48%" valign="top">
-<pre><font color="#bd93f9">shepherd</font>@<font color="#8be9fd">Ireogueche</font>
--------------------------------
-<font color="#72d6a0">OS</font>         Linux / Kali Linux
-<font color="#72d6a0">SHELL</font>      Bash
-<font color="#72d6a0">LANGUAGE</font>   Python
-<font color="#72d6a0">EDUCATION</font>  Law
-<font color="#72d6a0">LOCATION</font>   Nigeria
+<td>
 
-<font color="#bd93f9">INTERESTS</font>
-Cybersecurity
-Information security
-Data privacy
-Networking
-Technology &amp; law
+<pre>┌──(shepherd㉿Ireogueche)-[~/operations]
+└─$ <b>cat areas-of-interest.map</b>
 
-<font color="#bd93f9">PROFILE</font>
-Divinegift Ireogueche
-GitHub: Ireogueche
+  [01]  INFORMATION SECURITY
+        └── Security concepts · threat awareness
 
-<font color="#72d6a0">STATUS</font>     Learning · Building
-</pre>
+  [02]  NETWORKING
+        └── Protocols · network fundamentals
+
+  [03]  PYTHON & AUTOMATION
+        └── Scripting · tooling · problem solving
+
+  [04]  PRIVACY & CYBER LAW
+        └── Data protection · digital rights
+
+  [05]  SECURITY TESTING
+        └── Ethical practice · authorised labs</pre>
+
 </td>
 </tr>
-<tr><td colspan="2"><hr /></td></tr>
-<tr><td colspan="2">
-<pre><font color="#72d6a0">┌──(shepherd㉿Ireogueche)-[~]</font>
-└─$ <font color="#8be9fd">ls -la ~/interests/</font>
+<tr>
+<td>
 
-drwxr-xr-x  cybersecurity/
-drwxr-xr-x  information-security/
-drwxr-xr-x  data-privacy/
-drwxr-xr-x  networking/
-drwxr-xr-x  python/
-drwxr-xr-x  cyber-law/
-</pre>
-</td></tr>
-<tr><td colspan="2">
-<pre><font color="#72d6a0">┌──(shepherd㉿Ireogueche)-[~/environment]</font>
-└─$ <font color="#8be9fd">cat tools.txt</font>
+<pre>┌──(shepherd㉿Ireogueche)-[~/workbench]
+└─$ <b>ls -1 ./toolbox</b>
 
-[ Python ]   [ Linux ]   [ Git ]   [ GitHub ]
-[ Nmap ]     [ Wireshark ]   [ Burp Suite ]
-</pre>
-</td></tr>
-<tr><td colspan="2">
-<pre><font color="#72d6a0">┌──(shepherd㉿Ireogueche)-[~/learning]</font>
-└─$ <font color="#8be9fd">cat current-focus.txt</font>
+<span style="color:#8be9fd">[ learning ]</span>  Python
+<span style="color:#8be9fd">[ learning ]</span>  Linux / Kali
+<span style="color:#8be9fd">[ exploring ]</span> Git & GitHub
+<span style="color:#8be9fd">[ exploring ]</span> Networking
+<span style="color:#8be9fd">[ studying ]</span>  Nmap · Wireshark · Burp Suite</pre>
 
-<font color="#72d6a0">[+]</font> Linux and command-line fundamentals
-<font color="#72d6a0">[+]</font> Python programming
-<font color="#72d6a0">[+]</font> Networking and security concepts
-<font color="#72d6a0">[+]</font> Ethical security testing in authorised labs
-<font color="#72d6a0">[+]</font> Privacy, data protection and cyber law
-</pre>
-</td></tr>
-<tr><td colspan="2">
-<pre><font color="#72d6a0">┌──(shepherd㉿Ireogueche)-[~/github]</font>
-└─$ <font color="#8be9fd">github-stats --user Ireogueche</font></pre>
-<p align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=Ireogueche&amp;show_icons=true&amp;hide_border=true&amp;bg_color=0b1020&amp;title_color=8be9fd&amp;icon_color=bd93f9&amp;text_color=c9d1d9" alt="GitHub statistics" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ireogueche&amp;layout=compact&amp;hide_border=true&amp;bg_color=0b1020&amp;title_color=8be9fd&amp;text_color=c9d1d9" alt="Top languages" />
-</p>
-</td></tr>
-<tr><td colspan="2">
-<pre><font color="#72d6a0">┌──(shepherd㉿Ireogueche)-[~]</font>
-└─$ <font color="#8be9fd">echo "Always learning. Always building."</font>
+<div align="center">
+
+<a href="https://www.python.org/"><img src="https://img.shields.io/badge/Python-1b263b?style=for-the-badge&logo=python&logoColor=3776AB" alt="Python" /></a>
+<a href="https://www.kali.org/"><img src="https://img.shields.io/badge/Kali_Linux-1b263b?style=for-the-badge&logo=kalilinux&logoColor=557C94" alt="Kali Linux" /></a>
+<a href="https://git-scm.com/"><img src="https://img.shields.io/badge/Git-1b263b?style=for-the-badge&logo=git&logoColor=F05032" alt="Git" /></a>
+<a href="https://nmap.org/"><img src="https://img.shields.io/badge/Nmap-1b263b?style=for-the-badge&logoColor=8be9fd" alt="Nmap" /></a>
+<a href="https://www.wireshark.org/"><img src="https://img.shields.io/badge/Wireshark-1b263b?style=for-the-badge&logo=wireshark&logoColor=1679A7" alt="Wireshark" /></a>
+<a href="https://portswigger.net/burp"><img src="https://img.shields.io/badge/Burp_Suite-1b263b?style=for-the-badge&logo=burpsuite&logoColor=FF6633" alt="Burp Suite" /></a>
+
+</div>
+
+</td>
+</tr>
+<tr>
+<td>
+
+<pre>┌──(shepherd㉿Ireogueche)-[~/telemetry]
+└─$ <b>github-monitor --user Ireogueche</b>
+
+<span style="color:#55d6a5">● LIVE WIDGETS</span>  Data supplied by GitHub and widget services</pre>
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=Ireogueche&show_icons=true&hide_border=true&bg_color=0b1020&title_color=8be9fd&icon_color=bd93f9&text_color=c9d1d9&ring_color=55d6a5" height="175" alt="GitHub profile statistics" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ireogueche&layout=compact&hide_border=true&bg_color=0b1020&title_color=8be9fd&text_color=c9d1d9" height="175" alt="Most used languages" />
+
+<img src="https://streak-stats.demolab.com?user=Ireogueche&theme=transparent&hide_border=true&ring=8be9fd&fire=bd93f9&currStreakLabel=8be9fd&sideLabels=c9d1d9&dates=718096" width="95%" alt="GitHub contribution streak" />
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Ireogueche&bg_color=0b1020&color=c9d1d9&line=38bdf8&point=bd93f9&area=true&hide_border=true" width="100%" alt="GitHub contribution activity graph" />
+
+</div>
+
+</td>
+</tr>
+<tr>
+<td>
+
+<pre>┌──(shepherd㉿Ireogueche)-[~/notes]
+└─$ <b>tail -n 5 mission.log</b>
+
+[+] Keep learning the fundamentals.
+[+] Build useful things.
+[+] Understand systems before testing them.
+[+] Practise responsibly and with permission.
+[+] Connect technology with law and privacy.
+
+┌──(shepherd㉿Ireogueche)-[~]
+└─$ <b>printf "Always learning. Always building.\n"</b>
 
 Always learning. Always building.
 
-<font color="#72d6a0">┌──(shepherd㉿Ireogueche)-[~]</font>
-└─$ <font color="#bd93f9">_</font></pre>
-</td></tr>
+┌──(shepherd㉿Ireogueche)-[~]
+└─$ <span style="color:#bd93f9">█</span></pre>
+
+</td>
+</tr>
 </table>
 
-<table width="100%" cellpadding="8" cellspacing="0" border="0" bgcolor="#151b2b">
-<tr><td align="center"><sub><code>shepherd@Ireogueche</code> · Linux-inspired profile · <a href="https://github.com/Ireogueche">github.com/Ireogueche</a></sub></td></tr>
-</table>
+<div align="center">
 
-</td></tr></table>
+<sub><code>SESSION: ACTIVE</code> &nbsp;·&nbsp; <code>USER: SHEPHERD</code> &nbsp;·&nbsp; <a href="https://github.com/Ireogueche">OPEN GITHUB PROFILE</a></sub>
+
 </div>
