@@ -1,0 +1,23 @@
+name: telemetry
+on:
+  push:
+    branches: [main]
+    paths: ['scripts/**', '.github/workflows/telemetry.yml']
+  schedule:
+    - cron: '17 */6 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/telemetry.py
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/telemetry*.svg
+          git diff --cached --quiet || (git commit -m "chore: refresh telemetry" && git push)

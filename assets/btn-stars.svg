@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 225 48" width="225" height="48"><style>text{font-family:'JetBrains Mono','DejaVu Sans Mono',Consolas,Menlo,monospace;white-space:pre}
+.in{animation:in .25s ease-out both}@keyframes in{from{opacity:0;transform:translateY(3px)}to{opacity:1;transform:none}}
+.led{animation:led 1.6s steps(1) infinite}@keyframes led{50%{opacity:.2}}
+.cur{animation:led 1s steps(1) infinite}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style><rect width="225" height="48" fill="#060912"/><rect x="6" y="7" width="213" height="34" rx="6" fill="#111c38" stroke="#ffd166"/><circle cx="21" cy="24" r="4" fill="#ffd166" class="led" style="animation-delay:0.3s"/><text x="120.5" y="29" fill="#ffd166" font-size="15" font-weight="700" text-anchor="middle" xml:space="preserve">STARRED</text></svg>
